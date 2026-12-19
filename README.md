@@ -2,6 +2,8 @@
 
 > **使用许可**　本项目采用[自定义非开源许可证](LICENSE)，仅限非商业科研和教学，可在本地修改。商用或再分发原版、修改版均须事先另获书面许可。本协议不授予任何专利许可。
 
+如果您在科研或教学中使用本程序，建议引用我们的论文《[Constellation-Level Impacted Modeling With Characteristic Quantization for Solar Background Noise on LEO Mega-Constellations](https://doi.org/10.1109/TCOMM.2026.3729484)》。
+
 [English guide](README.en.md)
 
 输入 Walker Delta 星座参数，查看一年中哪些轨道面的星间链路会受到太阳背景光影响，以及每天最多有多少条链路同时中断。程序在本机运行，可切换中英文，并可选择是否考虑 J2 摄动。

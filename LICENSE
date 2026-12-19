@@ -26,6 +26,11 @@ Copyright (c) 2026 XiyangLiu666
 在适用法律允许的最大范围内，本项目按现状提供，不附带任何明示或默示担保。
 权利人不保证计算结果准确或适用于特定用途，也不对使用本项目产生的损失承担责任。
 
+如果您在科研或教学中使用本程序，建议引用我们的论文（自愿引用，不作为许可条件）
+X. Liu et al., “Constellation-Level Impacted Modeling With Characteristic Quantization for Solar Background Noise on LEO Mega-Constellations,”
+IEEE Transactions on Communications, vol. 74, pp. 13718–13732, 2026.
+https://doi.org/10.1109/TCOMM.2026.3729484
+
 原始仓库 https://github.com/XiyangLiu666/solar_calendar
 
 ---
@@ -62,5 +67,11 @@ To the maximum extent permitted by applicable law, the Project is provided
 as is, without any express or implied warranty. The Licensor does not
 guarantee accuracy of results or fitness for a particular purpose and
 accepts no liability for losses arising from use of the Project.
+
+If you use this software in research or teaching, we encourage you to cite our paper
+(citation is optional and is not a condition of this license).
+X. Liu et al., “Constellation-Level Impacted Modeling With Characteristic Quantization for Solar Background Noise on LEO Mega-Constellations,”
+IEEE Transactions on Communications, vol. 74, pp. 13718–13732, 2026.
+https://doi.org/10.1109/TCOMM.2026.3729484
 
 Original repository https://github.com/XiyangLiu666/solar_calendar
