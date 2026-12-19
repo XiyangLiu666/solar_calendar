@@ -1,5 +1,7 @@
 # Satellite Network Solar Outage Calendar
 
+> **License** · This project uses a [custom, non-open-source license](LICENSE) for noncommercial research and teaching only. Local modifications are allowed. Commercial use or redistribution of original or modified versions requires separate prior written permission. No patent license is granted.
+
 [中文说明](README.md)
 
 Identify which orbital planes and adjacent plane pairs experience solar interference in a Walker Delta constellation. Inspect the peak number of simultaneous link outages for each UTC day, with optional J2 perturbation.

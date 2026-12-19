@@ -1,0 +1,66 @@
+卫星网络日凌历非商业科研与教学许可协议
+Solar Calendar Noncommercial Research and Teaching License
+
+Copyright (c) 2026 XiyangLiu666
+
+1. 适用范围
+本协议适用于权利人 XiyangLiu666 在本仓库中提供并享有著作权的程序、文档及
+示例图片（以下统称“本项目”）。第三方依赖及其他第三方材料适用各自的许可。
+
+2. 许可的用途
+权利人授予你一项免费的、非独占、不可转让、不可再许可的著作权许可。
+你可以仅为非商业科研或非商业教学目的下载、在本地复制、运行和修改本项目，
+并在本地为上述目的使用修改后的版本。请在副本中保留版权声明和本协议。
+
+3. 须另行取得许可的用途
+商业使用，或向他人分发、发布、提供本项目或其修改版本的全部或部分内容，
+须事先取得权利人的另行书面许可。即使免费提供或出于科研、教学目的，
+再分发也须另行取得许可。你可以分享原始仓库的链接。
+本协议不限制适用法律允许的行为，也不限制 GitHub 服务条款已授予的站内权利，
+包括查看和派生（Fork）公开仓库。
+
+4. 权利保留
+本协议不授予任何专利许可。未明确授予的权利均由相应权利人保留。
+
+5. 免责声明
+在适用法律允许的最大范围内，本项目按现状提供，不附带任何明示或默示担保。
+权利人不保证计算结果准确或适用于特定用途，也不对使用本项目产生的损失承担责任。
+
+原始仓库 https://github.com/XiyangLiu666/solar_calendar
+
+---
+
+1. Scope
+This license covers the software, documentation and example images in this
+repository in which XiyangLiu666 (the Licensor) holds copyright (the Project).
+Third-party dependencies and other third-party materials remain subject to
+their respective licenses.
+
+2. Permitted uses
+The Licensor grants you a royalty-free, nonexclusive, nontransferable,
+non-sublicensable copyright license to download, locally copy, run and
+modify the Project solely for noncommercial research or noncommercial
+teaching, and to use modified versions locally for those purposes.
+Retain the copyright notice and this license in your copies.
+
+3. Uses requiring separate permission
+Commercial use and any distribution, publication or sharing with others
+of all or part of the Project or modified versions require separate prior
+written permission from the Licensor. Redistribution requires permission
+even when free of charge or for research or teaching. You may share a link
+to the original repository.
+This license does not restrict acts permitted by applicable law or rights
+already granted under the GitHub Terms of Service within GitHub, including
+viewing and forking a public repository.
+
+4. Reservation of rights
+No patent license is granted under this agreement. All rights not expressly
+granted are reserved by their respective holders.
+
+5. Disclaimer
+To the maximum extent permitted by applicable law, the Project is provided
+as is, without any express or implied warranty. The Licensor does not
+guarantee accuracy of results or fitness for a particular purpose and
+accepts no liability for losses arising from use of the Project.
+
+Original repository https://github.com/XiyangLiu666/solar_calendar
